@@ -1,0 +1,38 @@
+# Python & Django backend
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.sqlite3
+civiceye_backend/civiceye.db
+civiceye_backend/media/
+civiceye_backend/.env
+
+# Node, Expo & React Native frontend
+node_modules/
+.expo/
+MyNewApp/.expo/
+MyNewApp/dist/
+MyNewApp/web-build/
+MyNewApp/.env
+MyNewApp/.env*.local
+*.tsbuildinfo
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# Native / build artifacts
+MyNewApp/ios/
+MyNewApp/android/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
